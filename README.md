@@ -16,7 +16,7 @@
 
 1. Клонировать репозиторий:
 ```bash
-git clone https://github.com/<beevarandd24>/lab-git-<Резяпов>.git
+git clone https://github.com/beevarandd24/lab-git-<Резяпов>.git
 ```
 2. Перейти в папку проекта:
 ```bash
